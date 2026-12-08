@@ -547,6 +547,7 @@ message OMSData {
     OMSMotion motion_poi = 12;      // point of interest
     OMSMotionSp motion_sp = 13;
     OMSStatus status = 14;
+	xyz_vector filtered_acc_m_ss = 15; // sensor frame
 }
 
 /** Estimator Messages */
