@@ -652,11 +652,14 @@ message TegraStats {
 
 message Metrics {
     uint32 control_overrun_count = 1;
-    uint32 autonomy_overrun_count = 2;
-    float autonomy_loop_ms = 3;
-    float control_loop_ms = 4;
-    float lidar_scan_deskew_ms = 5;
-    float perception_odom_ms = 6;
-    float slam_ms = 7;
-    float planning_ms = 8;
+    float control_loop_ms = 2;
+    float control_wakeup_delay_ms = 3;
+    uint32 autonomy_overrun_count = 4;
+    float autonomy_loop_ms = 5;
+    float autonomy_processing_ms = 6;
+    float lidar_scan_wait_ms = 7;
+    float lidar_deskew_ms = 8;
+    float perception_odom_ms = 9;
+    float slam_ms = 10;
+    float planning_ms = 11;
 }
