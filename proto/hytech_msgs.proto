@@ -650,16 +650,19 @@ message TegraStats {
     float vin_sys_5v0_mw = 82;
 }
 
-message Metrics {
-    uint32 control_overrun_count = 1;
-    float control_loop_ms = 2;
-    float control_wakeup_delay_ms = 3;
-    uint32 autonomy_overrun_count = 4;
-    float autonomy_loop_ms = 5;
-    float autonomy_processing_ms = 6;
-    float lidar_scan_wait_ms = 7;
-    float lidar_deskew_ms = 8;
-    float perception_odom_ms = 9;
-    float slam_ms = 10;
-    float planning_ms = 11;
+message ControlMetrics {
+    uint32 overrun_count = 1;
+    float loop_ms = 2;
+    float wakeup_delay_ms = 3;
+}
+
+message AutonomyMetrics {
+    uint32 overrun_count = 1;
+    float loop_ms = 2;
+    float processing_ms = 3;
+    float lidar_scan_wait_ms = 4;
+    float lidar_deskew_ms = 5;
+    float perception_odom_ms = 6;
+    float slam_ms = 7;
+    float planning_ms = 8;
 }
