@@ -649,3 +649,14 @@ message TegraStats {
     float vdd_cpu_cv_mw = 81;
     float vin_sys_5v0_mw = 82;
 }
+
+message Metrics {
+    uint32 control_overrun_count = 1;
+    uint32 autonomy_overrun_count = 2;
+    float autonomy_loop_ms = 3;
+    float control_loop_ms = 4;
+    float lidar_scan_deskew_ms = 5;
+    float perception_odom_ms = 6;
+    float slam_ms = 7;
+    float planning_ms = 8;
+}
